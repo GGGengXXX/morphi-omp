@@ -63,3 +63,4 @@ policy_eval/omp_prod/qc/real_ep28_*.jpg
 policy_eval/omp_prod/real_ref_f1060*.png
 policy_eval/omp_prod/scenes/ref_*.png
 policy_eval/omp_prod/feishu_*.md
+v2_full_horizon/proto01/
