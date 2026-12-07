@@ -1,0 +1,11 @@
+[
+  {
+    "out_name": "hotel_carpet_warm__p004",
+    "scene": "hotel_carpet_warm",
+    "base_case": "p004",
+    "structure": "structure_p004.mp4",
+    "first": "ref_hotel_carpet_warm.png",
+    "prompt": "prompt_hotel_carpet_warm.txt",
+    "seed": 1100
+  }
+]

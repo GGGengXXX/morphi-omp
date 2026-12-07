@@ -1,0 +1,65 @@
+# Local user environment & secrets (never commit real hosts/keys)
+config.env
+.env
+.env.*
+
+# macOS / Python / Editor clutter
+.DS_Store
+._*
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.vscode/
+.idea/
+
+# Large binary robot assets (persisted on ali NAS, synced via scripts/sync_assets.sh)
+assets/
+*.usd
+*.usda
+*.usdc
+*.usdz
+
+# Heavy generated media, archives, weights, and raw simulation rollouts
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar
+*.tar.gz
+*.safetensors
+*.parquet
+*.npz
+*.log
+
+# Local rollout & intermediate output directories
+renders/
+ground_trash/video/
+planned_pick/*.jpg
+planned_pick/*.png
+retarget_pick/near/
+retarget_pick/right/
+retarget_pick/left/
+retarget_pick/holdout/
+retarget_pick/front/
+retarget_pick/initial_trials/
+retarget_pick/second_trials/
+policy_eval/rollout_*/
+policy_eval/near_*/
+policy_eval/ab_gap/
+policy_eval/solar_smoke/
+policy_eval/omp_prod/solar_inputs/
+policy_eval/omp_prod/solar_outputs/
+policy_eval/omp_prod/multiscene_outputs/
+policy_eval/omp_prod/bind_test/
+policy_eval/omp_prod/qc/strip_*.png
+policy_eval/omp_prod/qc/dbg_*.png
+policy_eval/omp_prod/qc/chk_*.png
+policy_eval/omp_prod/qc/ms_strip_*.png
+policy_eval/omp_prod/qc/multiscene_smoke_qc.jpg
+policy_eval/omp_prod/qc/debug_*.jpg
+policy_eval/omp_prod/qc/real_ep28_*.jpg
+policy_eval/omp_prod/real_ref_f1060*.png
+policy_eval/omp_prod/scenes/ref_*.png
+policy_eval/omp_prod/feishu_*.md

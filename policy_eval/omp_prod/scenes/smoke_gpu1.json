@@ -1,0 +1,11 @@
+[
+  {
+    "out_name": "marble_lobby_bright__p006",
+    "scene": "marble_lobby_bright",
+    "base_case": "p006",
+    "structure": "structure_p006.mp4",
+    "first": "ref_marble_lobby_bright.png",
+    "prompt": "prompt_marble_lobby_bright.txt",
+    "seed": 1200
+  }
+]

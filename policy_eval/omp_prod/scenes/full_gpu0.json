@@ -1,0 +1,56 @@
+[
+  {
+    "out_name": "hotel_carpet_warm__p004",
+    "scene": "hotel_carpet_warm",
+    "base_case": "p004",
+    "structure": "structure_p004.mp4",
+    "first": "ref_hotel_carpet_warm.png",
+    "prompt": "prompt_hotel_carpet_warm.txt",
+    "seed": 1100
+  },
+  {
+    "out_name": "hotel_carpet_warm__p015",
+    "scene": "hotel_carpet_warm",
+    "base_case": "p015",
+    "structure": "structure_p015.mp4",
+    "first": "ref_hotel_carpet_warm.png",
+    "prompt": "prompt_hotel_carpet_warm.txt",
+    "seed": 1101
+  },
+  {
+    "out_name": "hotel_carpet_warm__p026",
+    "scene": "hotel_carpet_warm",
+    "base_case": "p026",
+    "structure": "structure_p026.mp4",
+    "first": "ref_hotel_carpet_warm.png",
+    "prompt": "prompt_hotel_carpet_warm.txt",
+    "seed": 1102
+  },
+  {
+    "out_name": "hotel_carpet_warm__p047",
+    "scene": "hotel_carpet_warm",
+    "base_case": "p047",
+    "structure": "structure_p047.mp4",
+    "first": "ref_hotel_carpet_warm.png",
+    "prompt": "prompt_hotel_carpet_warm.txt",
+    "seed": 1103
+  },
+  {
+    "out_name": "hotel_carpet_warm__p064",
+    "scene": "hotel_carpet_warm",
+    "base_case": "p064",
+    "structure": "structure_p064.mp4",
+    "first": "ref_hotel_carpet_warm.png",
+    "prompt": "prompt_hotel_carpet_warm.txt",
+    "seed": 1104
+  },
+  {
+    "out_name": "hotel_carpet_warm__p104",
+    "scene": "hotel_carpet_warm",
+    "base_case": "p104",
+    "structure": "structure_p104.mp4",
+    "first": "ref_hotel_carpet_warm.png",
+    "prompt": "prompt_hotel_carpet_warm.txt",
+    "seed": 1105
+  }
+]

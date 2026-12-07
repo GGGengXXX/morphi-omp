@@ -1,0 +1,33 @@
+{
+  "first_frame": 1020,
+  "last_sampled_frame": 1438,
+  "render_fps": 15,
+  "frame_count": 210,
+  "grasp_frame": 1196,
+  "release_frame": 1352,
+  "object_length_m_estimate": 0.16743623293535723,
+  "cap_holdout_error_px_540": {
+    "1120": 1.474827405841292,
+    "1180": 1.4917349063835432,
+    "1270": 2.027867086853683,
+    "1310": 3.0132717373837625,
+    "1334": 2.9734434105139793
+  },
+  "cap_holdout_median_px": 2.027867086853683,
+  "cap_world_before_m": [
+    0.8745506117224344,
+    -0.3094632318078138,
+    -0.4955728411978655
+  ],
+  "estimated_bin_radius_m": 0.105,
+  "estimated_bin_depth_m": 0.22,
+  "method": "Measured joints and planar odometry. Head-camera extrinsics and undistorted intrinsics from this episode. Bottle cap and bin landmarks fitted to the head video. Grip attachment is fitted visually. The released bottle is simulated with PhysX against the moving bin and handle at 480 Hz.",
+  "rendered_cap_holdout_error_px_540": {
+    "1120": 1.9921074953496574,
+    "1180": 0.8997052228826047,
+    "1270": 4.478717403532984,
+    "1310": 4.912771467512355,
+    "1334": 4.327335445574602
+  },
+  "rendered_cap_holdout_median_px": 4.327335445574602
+}

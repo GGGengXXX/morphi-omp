@@ -1,0 +1,11 @@
+[
+  {
+    "out_name": "terrazzo_mall_modern__p023",
+    "scene": "terrazzo_mall_modern",
+    "base_case": "p023",
+    "structure": "structure_p023.mp4",
+    "first": "ref_terrazzo_mall_modern.png",
+    "prompt": "prompt_terrazzo_mall_modern.txt",
+    "seed": 1600
+  }
+]

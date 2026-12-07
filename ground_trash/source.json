@@ -1,0 +1,135 @@
+{
+  "dataset": "/mnt/data/cpfs/b5/post_train_data/lijixiang/ground_trash/raw/ground_trash_DC-20260924-004_gen1110_ep28",
+  "episode": 0,
+  "mcap_id": "2113678194006953985",
+  "task": "\u79fb\u52a8\u64cd\u4f5c\u6361\u5730\u9762\u5783\u573e-25\u697c\u9152\u5e97\u623f\u95f4",
+  "source_fps": 30.0,
+  "start": 1020,
+  "stop_exclusive": 1440,
+  "stride": 2,
+  "robot_version": "V1.2",
+  "cameras": {
+    "head": {
+      "path": "/mnt/data/cpfs/b5/post_train_data/lijixiang/ground_trash/raw/ground_trash_DC-20260924-004_gen1110_ep28/videos/observation.images.head_undistorted/chunk-000/file-000.mp4",
+      "offset_s": 0.0,
+      "T_camera_link": {
+        "T_target_source": [
+          [
+            -0.001900397728913372,
+            0.0016467124583462445,
+            0.9999968384082776,
+            0.02371830544102139
+          ],
+          [
+            0.6228590489169749,
+            0.7823340681838873,
+            -0.00010459966537357256,
+            0.16780206382252552
+          ],
+          [
+            -0.7823317670085456,
+            0.6228568809099952,
+            -0.0025124156420734955,
+            0.03202984857418491
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "source": "TEST-007 head Kalibr AprilGrid, 16 samples, PnP median=0.256 px, hand-eye median=1.89 mm/0.127 deg",
+        "source_frame": "head01_link",
+        "target_frame": "camera4",
+        "transform_id": "T_camera4_head01_link"
+      },
+      "intrinsics": {
+        "model": "omni_radtan6_square_equal_fov",
+        "fov": 100.0,
+        "square": 1080,
+        "new_k": [
+          [
+            453.1138008357312,
+            0.0,
+            539.5
+          ],
+          [
+            0.0,
+            453.1138008357312,
+            539.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_deg": 0.0,
+        "yaw_deg": 0.0,
+        "view_rotation_applied": false
+      }
+    },
+    "right": {
+      "path": "/mnt/data/cpfs/b5/post_train_data/lijixiang/ground_trash/raw/ground_trash_DC-20260924-004_gen1110_ep28/videos/observation.images.right_undistorted/chunk-000/file-000.mp4",
+      "offset_s": 0.0,
+      "T_camera_link": {
+        "T_target_source": [
+          [
+            -0.9990594395519228,
+            -0.03394302050107247,
+            -0.026983469040537677,
+            -0.00200657322363657
+          ],
+          [
+            0.03627369739910941,
+            -0.995173449589326,
+            -0.0911812706068486,
+            0.08704050572245797
+          ],
+          [
+            -0.02375826422943656,
+            -0.09207429930086508,
+            0.9954686676581332,
+            -0.11449722861337992
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "source": "TEST-007 right hand Kalibr AprilGrid, 58 samples, PnP median=0.388 px, hand-eye median=7.16 mm/0.474 deg",
+        "source_frame": "arm08_link",
+        "target_frame": "camera4",
+        "transform_id": "T_camera4_arm08_link"
+      },
+      "intrinsics": {
+        "model": "omni_radtan6_square_equal_fov",
+        "fov": 100.0,
+        "square": 1080,
+        "new_k": [
+          [
+            453.1138008357312,
+            0.0,
+            539.5
+          ],
+          [
+            0.0,
+            453.1138008357312,
+            539.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_deg": 0.0,
+        "yaw_deg": 0.0,
+        "view_rotation_applied": false
+      }
+    }
+  }
+}

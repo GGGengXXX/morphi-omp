@@ -1,0 +1,56 @@
+[
+  {
+    "out_name": "blue_carpet_business__p021",
+    "scene": "blue_carpet_business",
+    "base_case": "p021",
+    "structure": "structure_p021.mp4",
+    "first": "ref_blue_carpet_business.png",
+    "prompt": "prompt_blue_carpet_business.txt",
+    "seed": 1400
+  },
+  {
+    "out_name": "blue_carpet_business__p025",
+    "scene": "blue_carpet_business",
+    "base_case": "p025",
+    "structure": "structure_p025.mp4",
+    "first": "ref_blue_carpet_business.png",
+    "prompt": "prompt_blue_carpet_business.txt",
+    "seed": 1401
+  },
+  {
+    "out_name": "blue_carpet_business__p040",
+    "scene": "blue_carpet_business",
+    "base_case": "p040",
+    "structure": "structure_p040.mp4",
+    "first": "ref_blue_carpet_business.png",
+    "prompt": "prompt_blue_carpet_business.txt",
+    "seed": 1402
+  },
+  {
+    "out_name": "blue_carpet_business__p061",
+    "scene": "blue_carpet_business",
+    "base_case": "p061",
+    "structure": "structure_p061.mp4",
+    "first": "ref_blue_carpet_business.png",
+    "prompt": "prompt_blue_carpet_business.txt",
+    "seed": 1403
+  },
+  {
+    "out_name": "blue_carpet_business__p085",
+    "scene": "blue_carpet_business",
+    "base_case": "p085",
+    "structure": "structure_p085.mp4",
+    "first": "ref_blue_carpet_business.png",
+    "prompt": "prompt_blue_carpet_business.txt",
+    "seed": 1404
+  },
+  {
+    "out_name": "blue_carpet_business__p113",
+    "scene": "blue_carpet_business",
+    "base_case": "p113",
+    "structure": "structure_p113.mp4",
+    "first": "ref_blue_carpet_business.png",
+    "prompt": "prompt_blue_carpet_business.txt",
+    "seed": 1405
+  }
+]

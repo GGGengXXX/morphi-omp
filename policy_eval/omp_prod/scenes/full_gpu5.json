@@ -1,0 +1,56 @@
+[
+  {
+    "out_name": "terrazzo_mall_modern__p023",
+    "scene": "terrazzo_mall_modern",
+    "base_case": "p023",
+    "structure": "structure_p023.mp4",
+    "first": "ref_terrazzo_mall_modern.png",
+    "prompt": "prompt_terrazzo_mall_modern.txt",
+    "seed": 1600
+  },
+  {
+    "out_name": "terrazzo_mall_modern__p080",
+    "scene": "terrazzo_mall_modern",
+    "base_case": "p080",
+    "structure": "structure_p080.mp4",
+    "first": "ref_terrazzo_mall_modern.png",
+    "prompt": "prompt_terrazzo_mall_modern.txt",
+    "seed": 1601
+  },
+  {
+    "out_name": "terrazzo_mall_modern__p096",
+    "scene": "terrazzo_mall_modern",
+    "base_case": "p096",
+    "structure": "structure_p096.mp4",
+    "first": "ref_terrazzo_mall_modern.png",
+    "prompt": "prompt_terrazzo_mall_modern.txt",
+    "seed": 1602
+  },
+  {
+    "out_name": "terrazzo_mall_modern__p099",
+    "scene": "terrazzo_mall_modern",
+    "base_case": "p099",
+    "structure": "structure_p099.mp4",
+    "first": "ref_terrazzo_mall_modern.png",
+    "prompt": "prompt_terrazzo_mall_modern.txt",
+    "seed": 1603
+  },
+  {
+    "out_name": "terrazzo_mall_modern__p117",
+    "scene": "terrazzo_mall_modern",
+    "base_case": "p117",
+    "structure": "structure_p117.mp4",
+    "first": "ref_terrazzo_mall_modern.png",
+    "prompt": "prompt_terrazzo_mall_modern.txt",
+    "seed": 1604
+  },
+  {
+    "out_name": "terrazzo_mall_modern__p120",
+    "scene": "terrazzo_mall_modern",
+    "base_case": "p120",
+    "structure": "structure_p120.mp4",
+    "first": "ref_terrazzo_mall_modern.png",
+    "prompt": "prompt_terrazzo_mall_modern.txt",
+    "seed": 1605
+  }
+]

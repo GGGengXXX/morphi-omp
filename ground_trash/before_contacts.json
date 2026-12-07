@@ -1,0 +1,20 @@
+{
+  "sample_hz": 480,
+  "sample_count": 6689,
+  "bottle_mesh_parts": 4,
+  "intersecting_samples": {
+    "wall_or_rim": 1298,
+    "bottom": 1243,
+    "handle": 0
+  },
+  "first_intersection_source_frame": {
+    "wall_or_rim": 1356.9375,
+    "bottom": 1360.375,
+    "handle": null
+  },
+  "final_lowest_point_from_inner_floor_mm": -49.64633353448755,
+  "final_lowest_point_from_outside_bottom_mm": -34.646332938441105,
+  "final_conservative_side_clearance_mm": -52.2740451763587,
+  "final_highest_point_from_rim_mm": -145.48735053397908,
+  "passed": false
+}

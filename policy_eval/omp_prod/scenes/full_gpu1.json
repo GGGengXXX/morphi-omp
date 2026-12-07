@@ -1,0 +1,56 @@
+[
+  {
+    "out_name": "marble_lobby_bright__p006",
+    "scene": "marble_lobby_bright",
+    "base_case": "p006",
+    "structure": "structure_p006.mp4",
+    "first": "ref_marble_lobby_bright.png",
+    "prompt": "prompt_marble_lobby_bright.txt",
+    "seed": 1200
+  },
+  {
+    "out_name": "marble_lobby_bright__p017",
+    "scene": "marble_lobby_bright",
+    "base_case": "p017",
+    "structure": "structure_p017.mp4",
+    "first": "ref_marble_lobby_bright.png",
+    "prompt": "prompt_marble_lobby_bright.txt",
+    "seed": 1201
+  },
+  {
+    "out_name": "marble_lobby_bright__p032",
+    "scene": "marble_lobby_bright",
+    "base_case": "p032",
+    "structure": "structure_p032.mp4",
+    "first": "ref_marble_lobby_bright.png",
+    "prompt": "prompt_marble_lobby_bright.txt",
+    "seed": 1202
+  },
+  {
+    "out_name": "marble_lobby_bright__p054",
+    "scene": "marble_lobby_bright",
+    "base_case": "p054",
+    "structure": "structure_p054.mp4",
+    "first": "ref_marble_lobby_bright.png",
+    "prompt": "prompt_marble_lobby_bright.txt",
+    "seed": 1203
+  },
+  {
+    "out_name": "marble_lobby_bright__p066",
+    "scene": "marble_lobby_bright",
+    "base_case": "p066",
+    "structure": "structure_p066.mp4",
+    "first": "ref_marble_lobby_bright.png",
+    "prompt": "prompt_marble_lobby_bright.txt",
+    "seed": 1204
+  },
+  {
+    "out_name": "marble_lobby_bright__p105",
+    "scene": "marble_lobby_bright",
+    "base_case": "p105",
+    "structure": "structure_p105.mp4",
+    "first": "ref_marble_lobby_bright.png",
+    "prompt": "prompt_marble_lobby_bright.txt",
+    "seed": 1205
+  }
+]

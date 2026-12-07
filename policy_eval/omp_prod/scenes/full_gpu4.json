@@ -1,0 +1,56 @@
+[
+  {
+    "out_name": "terracotta_sunlit_lounge__p022",
+    "scene": "terracotta_sunlit_lounge",
+    "base_case": "p022",
+    "structure": "structure_p022.mp4",
+    "first": "ref_terracotta_sunlit_lounge.png",
+    "prompt": "prompt_terracotta_sunlit_lounge.txt",
+    "seed": 1500
+  },
+  {
+    "out_name": "terracotta_sunlit_lounge__p045",
+    "scene": "terracotta_sunlit_lounge",
+    "base_case": "p045",
+    "structure": "structure_p045.mp4",
+    "first": "ref_terracotta_sunlit_lounge.png",
+    "prompt": "prompt_terracotta_sunlit_lounge.txt",
+    "seed": 1501
+  },
+  {
+    "out_name": "terracotta_sunlit_lounge__p062",
+    "scene": "terracotta_sunlit_lounge",
+    "base_case": "p062",
+    "structure": "structure_p062.mp4",
+    "first": "ref_terracotta_sunlit_lounge.png",
+    "prompt": "prompt_terracotta_sunlit_lounge.txt",
+    "seed": 1502
+  },
+  {
+    "out_name": "terracotta_sunlit_lounge__p092",
+    "scene": "terracotta_sunlit_lounge",
+    "base_case": "p092",
+    "structure": "structure_p092.mp4",
+    "first": "ref_terracotta_sunlit_lounge.png",
+    "prompt": "prompt_terracotta_sunlit_lounge.txt",
+    "seed": 1503
+  },
+  {
+    "out_name": "terracotta_sunlit_lounge__p101",
+    "scene": "terracotta_sunlit_lounge",
+    "base_case": "p101",
+    "structure": "structure_p101.mp4",
+    "first": "ref_terracotta_sunlit_lounge.png",
+    "prompt": "prompt_terracotta_sunlit_lounge.txt",
+    "seed": 1504
+  },
+  {
+    "out_name": "terracotta_sunlit_lounge__p116",
+    "scene": "terracotta_sunlit_lounge",
+    "base_case": "p116",
+    "structure": "structure_p116.mp4",
+    "first": "ref_terracotta_sunlit_lounge.png",
+    "prompt": "prompt_terracotta_sunlit_lounge.txt",
+    "seed": 1505
+  }
+]

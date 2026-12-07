@@ -1,0 +1,11 @@
+[
+  {
+    "out_name": "terracotta_sunlit_lounge__p022",
+    "scene": "terracotta_sunlit_lounge",
+    "base_case": "p022",
+    "structure": "structure_p022.mp4",
+    "first": "ref_terracotta_sunlit_lounge.png",
+    "prompt": "prompt_terracotta_sunlit_lounge.txt",
+    "seed": 1500
+  }
+]

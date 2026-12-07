@@ -1,0 +1,21 @@
+{
+  "status": "PASSED",
+  "dataset_path_ali": "/mnt/workspace/zgx/omp/omp-pi05-solar-54",
+  "dataset_size_mb": 220,
+  "renderer": "SolarRenderer-4step-H3-Ref2VA (_native_cudnn, 3x B20Z GPUs)",
+  "total_episodes": 54,
+  "total_frames": 21114,
+  "total_duration_s": 702.0,
+  "fps": 30,
+  "resolution": [448, 448, 3],
+  "views": ["head", "left", "right"],
+  "total_video_streams": 162,
+  "checked_loader_samples": 270,
+  "max_abs_action_error": 1.1920928955078125e-07,
+  "episodes": [
+    "near","right","left","holdout",
+    "p004","p006","p008","p015","p017","p018","p021","p022","p023","p025","p026","p032","p036","p040",
+    "p045","p047","p054","p059","p061","p062","p064","p066","p080","p083","p085","p092","p096","p099","p101","p104","p105","p112",
+    "p113","p116","p117","p120","p124","p125","p127","p130","p131","p135","p143","p144","p145","p151","p152","p154","p155","p156"
+  ]
+}

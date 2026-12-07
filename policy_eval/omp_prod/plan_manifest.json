@@ -1,0 +1,2130 @@
+[
+  {
+    "name": "p001",
+    "xy": [
+      0.52,
+      -0.26
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p001",
+    "pick_err_mm": 0.24,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.439
+  },
+  {
+    "name": "p002",
+    "xy": [
+      0.55,
+      -0.35
+    ],
+    "yaw_deg": 12.0,
+    "chassis_scale": 0.65,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p002",
+    "pick_err_mm": 1.53,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.345
+  },
+  {
+    "name": "p003",
+    "xy": [
+      0.56,
+      -0.22
+    ],
+    "yaw_deg": -12.0,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p003",
+    "pick_err_mm": 0.54,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.467
+  },
+  {
+    "name": "p004",
+    "xy": [
+      0.58,
+      -0.3
+    ],
+    "yaw_deg": 18.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.018,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p004",
+    "pick_err_mm": 1.66,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.385
+  },
+  {
+    "name": "p005",
+    "xy": [
+      0.59,
+      -0.38
+    ],
+    "yaw_deg": -15.0,
+    "chassis_scale": 0.64,
+    "waist_dip": -0.022,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p005",
+    "pick_err_mm": 0.39,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.305
+  },
+  {
+    "name": "p006",
+    "xy": [
+      0.6,
+      -0.25
+    ],
+    "yaw_deg": 8.0,
+    "chassis_scale": 0.72,
+    "waist_dip": -0.018,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p006",
+    "pick_err_mm": 0.7,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.431
+  },
+  {
+    "name": "p007",
+    "xy": [
+      0.62,
+      -0.32
+    ],
+    "yaw_deg": -18.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p007",
+    "pick_err_mm": 0.47,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.359
+  },
+  {
+    "name": "p008",
+    "xy": [
+      0.63,
+      -0.2
+    ],
+    "yaw_deg": 10.0,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p008",
+    "pick_err_mm": 0.06,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.477
+  },
+  {
+    "name": "p009",
+    "xy": [
+      0.65,
+      -0.28
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.62,
+    "waist_dip": -0.022,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p009",
+    "pick_err_mm": 0.38,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.396
+  },
+  {
+    "name": "p010",
+    "xy": [
+      0.66,
+      -0.39
+    ],
+    "yaw_deg": 14.0,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p010",
+    "pick_err_mm": 2.15,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.286
+  },
+  {
+    "name": "p011",
+    "xy": [
+      0.67,
+      -0.24
+    ],
+    "yaw_deg": -10.0,
+    "chassis_scale": 0.66,
+    "waist_dip": -0.018,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p011",
+    "pick_err_mm": 0.12,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.436
+  },
+  {
+    "name": "p012",
+    "xy": [
+      0.68,
+      -0.33
+    ],
+    "yaw_deg": 20.0,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p012",
+    "pick_err_mm": 1.85,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.347
+  },
+  {
+    "name": "p013",
+    "xy": [
+      0.69,
+      -0.21
+    ],
+    "yaw_deg": -16.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p013",
+    "pick_err_mm": 0.5,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.467
+  },
+  {
+    "name": "p014",
+    "xy": [
+      0.7,
+      -0.3
+    ],
+    "yaw_deg": -8.0,
+    "chassis_scale": 0.73,
+    "waist_dip": -0.018,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p014",
+    "pick_err_mm": 0.48,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.378
+  },
+  {
+    "name": "p015",
+    "xy": [
+      0.71,
+      -0.36
+    ],
+    "yaw_deg": 6.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p015",
+    "pick_err_mm": 1.34,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.32
+  },
+  {
+    "name": "p016",
+    "xy": [
+      0.72,
+      -0.25
+    ],
+    "yaw_deg": 15.0,
+    "chassis_scale": 0.65,
+    "waist_dip": -0.022,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p016",
+    "pick_err_mm": 0.34,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.43
+  },
+  {
+    "name": "p017",
+    "xy": [
+      0.73,
+      -0.19
+    ],
+    "yaw_deg": -6.0,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p017",
+    "pick_err_mm": 0.22,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.491
+  },
+  {
+    "name": "p018",
+    "xy": [
+      0.74,
+      -0.32
+    ],
+    "yaw_deg": -14.0,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p018",
+    "pick_err_mm": 0.11,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.365
+  },
+  {
+    "name": "p019",
+    "xy": [
+      0.75,
+      -0.27
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.72,
+    "waist_dip": -0.018,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p019",
+    "pick_err_mm": 0.86,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.416
+  },
+  {
+    "name": "p020",
+    "xy": [
+      0.76,
+      -0.38
+    ],
+    "yaw_deg": -10.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p020",
+    "pick_err_mm": 0.84,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.312
+  },
+  {
+    "name": "p021",
+    "xy": [
+      0.77,
+      -0.23
+    ],
+    "yaw_deg": 12.0,
+    "chassis_scale": 0.69,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p021",
+    "pick_err_mm": 0.8,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.459
+  },
+  {
+    "name": "p022",
+    "xy": [
+      0.78,
+      -0.3
+    ],
+    "yaw_deg": -8.0,
+    "chassis_scale": 0.66,
+    "waist_dip": -0.022,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p022",
+    "pick_err_mm": 0.03,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.395
+  },
+  {
+    "name": "p023",
+    "xy": [
+      0.79,
+      -0.24
+    ],
+    "yaw_deg": 16.0,
+    "chassis_scale": 0.71,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p023",
+    "pick_err_mm": 1.27,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.455
+  },
+  {
+    "name": "p024",
+    "xy": [
+      0.8,
+      -0.2
+    ],
+    "yaw_deg": -5.0,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p024",
+    "pick_err_mm": 0.27,
+    "drop_err_mm": 9.88,
+    "min_elbow_deg": -45.67,
+    "dist_to_second_bottle_m": 0.496
+  },
+  {
+    "name": "p025",
+    "xy": [
+      0.53,
+      -0.24
+    ],
+    "yaw_deg": 6.0,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p025",
+    "pick_err_mm": 0.25,
+    "drop_err_mm": 11.22
+  },
+  {
+    "name": "p026",
+    "xy": [
+      0.54,
+      -0.28
+    ],
+    "yaw_deg": -10.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p026",
+    "pick_err_mm": 0.31,
+    "drop_err_mm": 11.36
+  },
+  {
+    "name": "p027",
+    "xy": [
+      0.56,
+      -0.33
+    ],
+    "yaw_deg": 8.0,
+    "chassis_scale": 0.69,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p027",
+    "pick_err_mm": 0.91,
+    "drop_err_mm": 11.34
+  },
+  {
+    "name": "p028",
+    "xy": [
+      0.57,
+      -0.21
+    ],
+    "yaw_deg": 14.0,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p028",
+    "pick_err_mm": 0.27,
+    "drop_err_mm": 11.24
+  },
+  {
+    "name": "p029",
+    "xy": [
+      0.59,
+      -0.27
+    ],
+    "yaw_deg": -8.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p029",
+    "pick_err_mm": 0.34,
+    "drop_err_mm": 11.22
+  },
+  {
+    "name": "p030",
+    "xy": [
+      0.61,
+      -0.34
+    ],
+    "yaw_deg": 10.0,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p030",
+    "pick_err_mm": 1.13,
+    "drop_err_mm": 11.34
+  },
+  {
+    "name": "p031",
+    "xy": [
+      0.62,
+      -0.23
+    ],
+    "yaw_deg": -14.0,
+    "chassis_scale": 0.71,
+    "waist_dip": -0.018,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p031",
+    "pick_err_mm": 0.2,
+    "drop_err_mm": 11.24
+  },
+  {
+    "name": "p032",
+    "xy": [
+      0.64,
+      -0.29
+    ],
+    "yaw_deg": 5.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p032",
+    "pick_err_mm": 0.39,
+    "drop_err_mm": 11.22
+  },
+  {
+    "name": "p033",
+    "xy": [
+      0.65,
+      -0.22
+    ],
+    "yaw_deg": 16.0,
+    "chassis_scale": 0.69,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p033",
+    "pick_err_mm": 0.43,
+    "drop_err_mm": 11.36
+  },
+  {
+    "name": "p034",
+    "xy": [
+      0.66,
+      -0.32
+    ],
+    "yaw_deg": -6.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p034",
+    "pick_err_mm": 0.14,
+    "drop_err_mm": 11.34
+  },
+  {
+    "name": "p035",
+    "xy": [
+      0.67,
+      -0.26
+    ],
+    "yaw_deg": 12.0,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p035",
+    "pick_err_mm": 0.59,
+    "drop_err_mm": 11.24
+  },
+  {
+    "name": "p036",
+    "xy": [
+      0.68,
+      -0.2
+    ],
+    "yaw_deg": -8.0,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p036",
+    "pick_err_mm": 0.42,
+    "drop_err_mm": 11.22
+  },
+  {
+    "name": "p037",
+    "xy": [
+      0.69,
+      -0.35
+    ],
+    "yaw_deg": 8.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p037",
+    "pick_err_mm": 1.28,
+    "drop_err_mm": 11.34
+  },
+  {
+    "name": "p038",
+    "xy": [
+      0.7,
+      -0.24
+    ],
+    "yaw_deg": -12.0,
+    "chassis_scale": 0.69,
+    "waist_dip": -0.018,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p038",
+    "pick_err_mm": 0.15,
+    "drop_err_mm": 11.36
+  },
+  {
+    "name": "p039",
+    "xy": [
+      0.72,
+      -0.29
+    ],
+    "yaw_deg": 10.0,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p039",
+    "pick_err_mm": 0.9,
+    "drop_err_mm": 11.22
+  },
+  {
+    "name": "p040",
+    "xy": [
+      0.73,
+      -0.23
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p040",
+    "pick_err_mm": 0.06,
+    "drop_err_mm": 11.24
+  },
+  {
+    "name": "p041",
+    "xy": [
+      0.75,
+      -0.21
+    ],
+    "yaw_deg": -15.0,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p041",
+    "pick_err_mm": 0.22,
+    "drop_err_mm": 11.22
+  },
+  {
+    "name": "p042",
+    "xy": [
+      0.75,
+      -0.34
+    ],
+    "yaw_deg": 6.0,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p042",
+    "pick_err_mm": 1.33,
+    "drop_err_mm": 11.34
+  },
+  {
+    "name": "p043",
+    "xy": [
+      0.76,
+      -0.26
+    ],
+    "yaw_deg": 14.0,
+    "chassis_scale": 0.71,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p043",
+    "pick_err_mm": 1.11,
+    "drop_err_mm": 11.36
+  },
+  {
+    "name": "p044",
+    "xy": [
+      0.78,
+      -0.21
+    ],
+    "yaw_deg": -9.0,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p044",
+    "pick_err_mm": 0.11,
+    "drop_err_mm": 11.22
+  },
+  {
+    "name": "p045",
+    "xy": [
+      0.544,
+      -0.377
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.662,
+    "waist_dip": -0.0209,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p045",
+    "pick_err_mm": 0.83,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p046",
+    "xy": [
+      0.54,
+      -0.35
+    ],
+    "yaw_deg": 6.0,
+    "chassis_scale": 0.712,
+    "waist_dip": -0.021,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p046",
+    "pick_err_mm": 0.74,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p047",
+    "xy": [
+      0.514,
+      -0.304
+    ],
+    "yaw_deg": -6.9,
+    "chassis_scale": 0.723,
+    "waist_dip": -0.0191,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p047",
+    "pick_err_mm": 0.26,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p048",
+    "xy": [
+      0.54,
+      -0.311
+    ],
+    "yaw_deg": 3.3,
+    "chassis_scale": 0.684,
+    "waist_dip": -0.0185,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p048",
+    "pick_err_mm": 0.87,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p049",
+    "xy": [
+      0.527,
+      -0.246
+    ],
+    "yaw_deg": -8.5,
+    "chassis_scale": 0.67,
+    "waist_dip": -0.0191,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p049",
+    "pick_err_mm": 0.23,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p050",
+    "xy": [
+      0.534,
+      -0.267
+    ],
+    "yaw_deg": 4.8,
+    "chassis_scale": 0.681,
+    "waist_dip": -0.0185,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p050",
+    "pick_err_mm": 0.64,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p051",
+    "xy": [
+      0.549,
+      -0.224
+    ],
+    "yaw_deg": -15.2,
+    "chassis_scale": 0.66,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p051",
+    "pick_err_mm": 0.56,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p052",
+    "xy": [
+      0.526,
+      -0.217
+    ],
+    "yaw_deg": 11.6,
+    "chassis_scale": 0.655,
+    "waist_dip": -0.0187,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p052",
+    "pick_err_mm": 0.6,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p053",
+    "xy": [
+      0.554,
+      -0.357
+    ],
+    "yaw_deg": -2.5,
+    "chassis_scale": 0.685,
+    "waist_dip": -0.0205,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p053",
+    "pick_err_mm": 0.48,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p054",
+    "xy": [
+      0.58,
+      -0.377
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.673,
+    "waist_dip": -0.0188,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p054",
+    "pick_err_mm": 1.18,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p055",
+    "xy": [
+      0.576,
+      -0.304
+    ],
+    "yaw_deg": -4.3,
+    "chassis_scale": 0.721,
+    "waist_dip": -0.0183,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p055",
+    "pick_err_mm": 0.41,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p056",
+    "xy": [
+      0.566,
+      -0.333
+    ],
+    "yaw_deg": 4.0,
+    "chassis_scale": 0.65,
+    "waist_dip": -0.0217,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p056",
+    "pick_err_mm": 0.44,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p057",
+    "xy": [
+      0.576,
+      -0.26
+    ],
+    "yaw_deg": -18.8,
+    "chassis_scale": 0.677,
+    "waist_dip": -0.0213,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p057",
+    "pick_err_mm": 0.9,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p058",
+    "xy": [
+      0.567,
+      -0.265
+    ],
+    "yaw_deg": 15.6,
+    "chassis_scale": 0.671,
+    "waist_dip": -0.019,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p058",
+    "pick_err_mm": 0.95,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p059",
+    "xy": [
+      0.576,
+      -0.198
+    ],
+    "yaw_deg": -3.3,
+    "chassis_scale": 0.688,
+    "waist_dip": -0.0201,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p059",
+    "pick_err_mm": 0.42,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p060",
+    "xy": [
+      0.575,
+      -0.214
+    ],
+    "yaw_deg": 3.4,
+    "chassis_scale": 0.72,
+    "waist_dip": -0.021,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p060",
+    "pick_err_mm": 0.33,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p061",
+    "xy": [
+      0.623,
+      -0.341
+    ],
+    "yaw_deg": -5.5,
+    "chassis_scale": 0.669,
+    "waist_dip": -0.0211,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p061",
+    "pick_err_mm": 0.15,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p062",
+    "xy": [
+      0.601,
+      -0.368
+    ],
+    "yaw_deg": 14.7,
+    "chassis_scale": 0.696,
+    "waist_dip": -0.0184,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p062",
+    "pick_err_mm": 2.13,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p063",
+    "xy": [
+      0.619,
+      -0.319
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.656,
+    "waist_dip": -0.0219,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p063",
+    "pick_err_mm": 0.14,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p064",
+    "xy": [
+      0.597,
+      -0.337
+    ],
+    "yaw_deg": 3.8,
+    "chassis_scale": 0.699,
+    "waist_dip": -0.0184,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p064",
+    "pick_err_mm": 1.04,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p065",
+    "xy": [
+      0.62,
+      -0.286
+    ],
+    "yaw_deg": -14.8,
+    "chassis_scale": 0.713,
+    "waist_dip": -0.0207,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p065",
+    "pick_err_mm": 0.61,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p066",
+    "xy": [
+      0.598,
+      -0.256
+    ],
+    "yaw_deg": 14.8,
+    "chassis_scale": 0.672,
+    "waist_dip": -0.018,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p066",
+    "pick_err_mm": 1.02,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p067",
+    "xy": [
+      0.616,
+      -0.189
+    ],
+    "yaw_deg": -16.4,
+    "chassis_scale": 0.673,
+    "waist_dip": -0.0203,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p067",
+    "pick_err_mm": 0.7,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p068",
+    "xy": [
+      0.628,
+      -0.212
+    ],
+    "yaw_deg": 13.5,
+    "chassis_scale": 0.688,
+    "waist_dip": -0.0202,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p068",
+    "pick_err_mm": 0.19,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p069",
+    "xy": [
+      0.637,
+      -0.352
+    ],
+    "yaw_deg": -17.4,
+    "chassis_scale": 0.697,
+    "waist_dip": -0.0189,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p069",
+    "pick_err_mm": 0.16,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p070",
+    "xy": [
+      0.666,
+      -0.363
+    ],
+    "yaw_deg": 11.1,
+    "chassis_scale": 0.693,
+    "waist_dip": -0.0215,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p070",
+    "pick_err_mm": 1.19,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p071",
+    "xy": [
+      0.666,
+      -0.292
+    ],
+    "yaw_deg": -18.8,
+    "chassis_scale": 0.669,
+    "waist_dip": -0.0209,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p071",
+    "pick_err_mm": 0.68,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p072",
+    "xy": [
+      0.668,
+      -0.337
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.665,
+    "waist_dip": -0.021,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p072",
+    "pick_err_mm": 0.35,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p073",
+    "xy": [
+      0.644,
+      -0.274
+    ],
+    "yaw_deg": -13.4,
+    "chassis_scale": 0.672,
+    "waist_dip": -0.0194,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p073",
+    "pick_err_mm": 0.34,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p074",
+    "xy": [
+      0.647,
+      -0.276
+    ],
+    "yaw_deg": 12.7,
+    "chassis_scale": 0.699,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p074",
+    "pick_err_mm": 0.71,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p075",
+    "xy": [
+      0.637,
+      -0.179
+    ],
+    "yaw_deg": -5.0,
+    "chassis_scale": 0.676,
+    "waist_dip": -0.0184,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p075",
+    "pick_err_mm": 0.18,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p076",
+    "xy": [
+      0.655,
+      -0.21
+    ],
+    "yaw_deg": 9.7,
+    "chassis_scale": 0.655,
+    "waist_dip": -0.0192,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p076",
+    "pick_err_mm": 0.21,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p077",
+    "xy": [
+      0.693,
+      -0.376
+    ],
+    "yaw_deg": -6.0,
+    "chassis_scale": 0.701,
+    "waist_dip": -0.0202,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p077",
+    "pick_err_mm": 0.55,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p078",
+    "xy": [
+      0.692,
+      -0.39
+    ],
+    "yaw_deg": 15.0,
+    "chassis_scale": 0.668,
+    "waist_dip": -0.0214,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p078",
+    "pick_err_mm": 2.06,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p079",
+    "xy": [
+      0.691,
+      -0.335
+    ],
+    "yaw_deg": -12.4,
+    "chassis_scale": 0.657,
+    "waist_dip": -0.0207,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p079",
+    "pick_err_mm": 0.19,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p080",
+    "xy": [
+      0.671,
+      -0.303
+    ],
+    "yaw_deg": 17.2,
+    "chassis_scale": 0.728,
+    "waist_dip": -0.0206,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p080",
+    "pick_err_mm": 1.17,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p081",
+    "xy": [
+      0.674,
+      -0.266
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.672,
+    "waist_dip": -0.0201,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p081",
+    "pick_err_mm": 0.07,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p082",
+    "xy": [
+      0.675,
+      -0.239
+    ],
+    "yaw_deg": 14.6,
+    "chassis_scale": 0.669,
+    "waist_dip": -0.0184,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p082",
+    "pick_err_mm": 0.88,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p083",
+    "xy": [
+      0.694,
+      -0.196
+    ],
+    "yaw_deg": -16.8,
+    "chassis_scale": 0.668,
+    "waist_dip": -0.019,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p083",
+    "pick_err_mm": 0.29,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p084",
+    "xy": [
+      0.675,
+      -0.215
+    ],
+    "yaw_deg": 14.7,
+    "chassis_scale": 0.709,
+    "waist_dip": -0.0213,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p084",
+    "pick_err_mm": 0.15,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p085",
+    "xy": [
+      0.731,
+      -0.37
+    ],
+    "yaw_deg": -7.9,
+    "chassis_scale": 0.673,
+    "waist_dip": -0.0189,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p085",
+    "pick_err_mm": 0.93,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p086",
+    "xy": [
+      0.742,
+      -0.343
+    ],
+    "yaw_deg": 18.4,
+    "chassis_scale": 0.651,
+    "waist_dip": -0.021,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p086",
+    "pick_err_mm": 2.07,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p087",
+    "xy": [
+      0.731,
+      -0.294
+    ],
+    "yaw_deg": -12.1,
+    "chassis_scale": 0.657,
+    "waist_dip": -0.0193,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p087",
+    "pick_err_mm": 0.14,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p088",
+    "xy": [
+      0.722,
+      -0.337
+    ],
+    "yaw_deg": 4.0,
+    "chassis_scale": 0.728,
+    "waist_dip": -0.0192,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p088",
+    "pick_err_mm": 1.13,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p089",
+    "xy": [
+      0.72,
+      -0.269
+    ],
+    "yaw_deg": -2.9,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.0191,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p089",
+    "pick_err_mm": 0.32,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p090",
+    "xy": [
+      0.733,
+      -0.235
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.661,
+    "waist_dip": -0.0202,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p090",
+    "pick_err_mm": 0.05,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p091",
+    "xy": [
+      0.736,
+      -0.176
+    ],
+    "yaw_deg": -9.1,
+    "chassis_scale": 0.685,
+    "waist_dip": -0.0198,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p091",
+    "pick_err_mm": 0.22,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p092",
+    "xy": [
+      0.719,
+      -0.194
+    ],
+    "yaw_deg": 6.0,
+    "chassis_scale": 0.677,
+    "waist_dip": -0.0187,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p092",
+    "pick_err_mm": 0.34,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p093",
+    "xy": [
+      0.793,
+      -0.386
+    ],
+    "yaw_deg": -4.9,
+    "chassis_scale": 0.694,
+    "waist_dip": -0.0213,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p093",
+    "pick_err_mm": 1.03,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p094",
+    "xy": [
+      0.752,
+      -0.37
+    ],
+    "yaw_deg": 17.1,
+    "chassis_scale": 0.663,
+    "waist_dip": -0.0189,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p094",
+    "pick_err_mm": 2.98,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p095",
+    "xy": [
+      0.788,
+      -0.312
+    ],
+    "yaw_deg": -10.2,
+    "chassis_scale": 0.651,
+    "waist_dip": -0.0181,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p095",
+    "pick_err_mm": 1.02,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p096",
+    "xy": [
+      0.77,
+      -0.293
+    ],
+    "yaw_deg": 16.0,
+    "chassis_scale": 0.716,
+    "waist_dip": -0.021,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p096",
+    "pick_err_mm": 1.37,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p097",
+    "xy": [
+      0.792,
+      -0.266
+    ],
+    "yaw_deg": -12.8,
+    "chassis_scale": 0.685,
+    "waist_dip": -0.0193,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p097",
+    "pick_err_mm": 0.41,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p098",
+    "xy": [
+      0.79,
+      -0.289
+    ],
+    "yaw_deg": 14.0,
+    "chassis_scale": 0.722,
+    "waist_dip": -0.0205,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p098",
+    "pick_err_mm": 1.44,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p099",
+    "xy": [
+      0.754,
+      -0.171
+    ],
+    "yaw_deg": 0.0,
+    "chassis_scale": 0.658,
+    "waist_dip": -0.0199,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p099",
+    "pick_err_mm": 0.09,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p100",
+    "xy": [
+      0.771,
+      -0.21
+    ],
+    "yaw_deg": 14.1,
+    "chassis_scale": 0.663,
+    "waist_dip": -0.0207,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p100",
+    "pick_err_mm": 0.58,
+    "drop_err_mm": 9.89
+  },
+  {
+    "name": "p101",
+    "xy": [
+      0.554,
+      -0.368
+    ],
+    "yaw_deg": -1.8,
+    "chassis_scale": 0.669,
+    "waist_dip": -0.0201,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p101",
+    "pick_err_mm": 0.75,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p102",
+    "xy": [
+      0.53,
+      -0.373
+    ],
+    "yaw_deg": 15.3,
+    "chassis_scale": 0.66,
+    "waist_dip": -0.0196,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p102",
+    "pick_err_mm": 2.18,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p103",
+    "xy": [
+      0.526,
+      -0.328
+    ],
+    "yaw_deg": 2.0,
+    "chassis_scale": 0.708,
+    "waist_dip": -0.0198,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p103",
+    "pick_err_mm": 0.63,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p104",
+    "xy": [
+      0.557,
+      -0.339
+    ],
+    "yaw_deg": 6.1,
+    "chassis_scale": 0.662,
+    "waist_dip": -0.0207,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p104",
+    "pick_err_mm": 0.82,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p105",
+    "xy": [
+      0.538,
+      -0.303
+    ],
+    "yaw_deg": -2.3,
+    "chassis_scale": 0.666,
+    "waist_dip": -0.0192,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p105",
+    "pick_err_mm": 0.45,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p106",
+    "xy": [
+      0.551,
+      -0.286
+    ],
+    "yaw_deg": 7.1,
+    "chassis_scale": 0.656,
+    "waist_dip": -0.0208,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p106",
+    "pick_err_mm": 0.4,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p107",
+    "xy": [
+      0.559,
+      -0.244
+    ],
+    "yaw_deg": -0.9,
+    "chassis_scale": 0.703,
+    "waist_dip": -0.019,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p107",
+    "pick_err_mm": 0.18,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p108",
+    "xy": [
+      0.558,
+      -0.267
+    ],
+    "yaw_deg": -13.3,
+    "chassis_scale": 0.677,
+    "waist_dip": -0.019,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p108",
+    "pick_err_mm": 0.3,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p109",
+    "xy": [
+      0.555,
+      -0.209
+    ],
+    "yaw_deg": 2.6,
+    "chassis_scale": 0.718,
+    "waist_dip": -0.0203,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p109",
+    "pick_err_mm": 0.23,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p110",
+    "xy": [
+      0.549,
+      -0.213
+    ],
+    "yaw_deg": -9.8,
+    "chassis_scale": 0.654,
+    "waist_dip": -0.0196,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p110",
+    "pick_err_mm": 0.39,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p111",
+    "xy": [
+      0.603,
+      -0.385
+    ],
+    "yaw_deg": 3.6,
+    "chassis_scale": 0.708,
+    "waist_dip": -0.0209,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p111",
+    "pick_err_mm": 0.9,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p112",
+    "xy": [
+      0.578,
+      -0.364
+    ],
+    "yaw_deg": 13.3,
+    "chassis_scale": 0.659,
+    "waist_dip": -0.0198,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p112",
+    "pick_err_mm": 1.76,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p113",
+    "xy": [
+      0.599,
+      -0.348
+    ],
+    "yaw_deg": 0.2,
+    "chassis_scale": 0.708,
+    "waist_dip": -0.0202,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p113",
+    "pick_err_mm": 0.51,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p114",
+    "xy": [
+      0.6,
+      -0.339
+    ],
+    "yaw_deg": 10.9,
+    "chassis_scale": 0.708,
+    "waist_dip": -0.0199,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p114",
+    "pick_err_mm": 1.15,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p115",
+    "xy": [
+      0.595,
+      -0.309
+    ],
+    "yaw_deg": 4.6,
+    "chassis_scale": 0.711,
+    "waist_dip": -0.0194,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p115",
+    "pick_err_mm": 0.62,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p116",
+    "xy": [
+      0.573,
+      -0.29
+    ],
+    "yaw_deg": -8.7,
+    "chassis_scale": 0.664,
+    "waist_dip": -0.0202,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p116",
+    "pick_err_mm": 0.31,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p117",
+    "xy": [
+      0.576,
+      -0.236
+    ],
+    "yaw_deg": -5.3,
+    "chassis_scale": 0.691,
+    "waist_dip": -0.0197,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p117",
+    "pick_err_mm": 0.3,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p118",
+    "xy": [
+      0.588,
+      -0.261
+    ],
+    "yaw_deg": -15.9,
+    "chassis_scale": 0.679,
+    "waist_dip": -0.0199,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p118",
+    "pick_err_mm": 0.56,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p119",
+    "xy": [
+      0.577,
+      -0.18
+    ],
+    "yaw_deg": -0.5,
+    "chassis_scale": 0.687,
+    "waist_dip": -0.0194,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p119",
+    "pick_err_mm": 0.26,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p120",
+    "xy": [
+      0.585,
+      -0.191
+    ],
+    "yaw_deg": -12.5,
+    "chassis_scale": 0.658,
+    "waist_dip": -0.021,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p120",
+    "pick_err_mm": 0.77,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p121",
+    "xy": [
+      0.654,
+      -0.35
+    ],
+    "yaw_deg": 0.9,
+    "chassis_scale": 0.673,
+    "waist_dip": -0.0197,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p121",
+    "pick_err_mm": 0.78,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p122",
+    "xy": [
+      0.652,
+      -0.368
+    ],
+    "yaw_deg": 13.2,
+    "chassis_scale": 0.661,
+    "waist_dip": -0.0207,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p122",
+    "pick_err_mm": 1.64,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p123",
+    "xy": [
+      0.623,
+      -0.344
+    ],
+    "yaw_deg": -4.3,
+    "chassis_scale": 0.661,
+    "waist_dip": -0.0199,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p123",
+    "pick_err_mm": 0.38,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p124",
+    "xy": [
+      0.646,
+      -0.348
+    ],
+    "yaw_deg": -10.8,
+    "chassis_scale": 0.715,
+    "waist_dip": -0.0205,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p124",
+    "pick_err_mm": 0.16,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p125",
+    "xy": [
+      0.614,
+      -0.299
+    ],
+    "yaw_deg": 5.7,
+    "chassis_scale": 0.656,
+    "waist_dip": -0.0204,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p125",
+    "pick_err_mm": 0.4,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p126",
+    "xy": [
+      0.631,
+      -0.279
+    ],
+    "yaw_deg": 13.3,
+    "chassis_scale": 0.689,
+    "waist_dip": -0.0206,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p126",
+    "pick_err_mm": 0.6,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p127",
+    "xy": [
+      0.649,
+      -0.27
+    ],
+    "yaw_deg": 4.8,
+    "chassis_scale": 0.7,
+    "waist_dip": -0.0204,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p127",
+    "pick_err_mm": 0.18,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p128",
+    "xy": [
+      0.627,
+      -0.251
+    ],
+    "yaw_deg": 10.6,
+    "chassis_scale": 0.698,
+    "waist_dip": -0.0199,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p128",
+    "pick_err_mm": 0.4,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p129",
+    "xy": [
+      0.638,
+      -0.218
+    ],
+    "yaw_deg": -4.7,
+    "chassis_scale": 0.683,
+    "waist_dip": -0.0208,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p129",
+    "pick_err_mm": 0.55,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p130",
+    "xy": [
+      0.628,
+      -0.192
+    ],
+    "yaw_deg": 10.5,
+    "chassis_scale": 0.656,
+    "waist_dip": -0.0195,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p130",
+    "pick_err_mm": 0.08,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p131",
+    "xy": [
+      0.663,
+      -0.387
+    ],
+    "yaw_deg": -2.0,
+    "chassis_scale": 0.684,
+    "waist_dip": -0.0199,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p131",
+    "pick_err_mm": 0.92,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p132",
+    "xy": [
+      0.701,
+      -0.379
+    ],
+    "yaw_deg": -12.5,
+    "chassis_scale": 0.686,
+    "waist_dip": -0.0208,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p132",
+    "pick_err_mm": 0.17,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p133",
+    "xy": [
+      0.676,
+      -0.35
+    ],
+    "yaw_deg": 1.6,
+    "chassis_scale": 0.701,
+    "waist_dip": -0.0201,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p133",
+    "pick_err_mm": 0.74,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p134",
+    "xy": [
+      0.66,
+      -0.326
+    ],
+    "yaw_deg": 13.4,
+    "chassis_scale": 0.705,
+    "waist_dip": -0.0192,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p134",
+    "pick_err_mm": 1.44,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p135",
+    "xy": [
+      0.669,
+      -0.304
+    ],
+    "yaw_deg": -5.9,
+    "chassis_scale": 0.695,
+    "waist_dip": -0.0196,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p135",
+    "pick_err_mm": 0.14,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p136",
+    "xy": [
+      0.707,
+      -0.298
+    ],
+    "yaw_deg": 6.9,
+    "chassis_scale": 0.686,
+    "waist_dip": -0.0197,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p136",
+    "pick_err_mm": 0.8,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p137",
+    "xy": [
+      0.67,
+      -0.237
+    ],
+    "yaw_deg": 1.1,
+    "chassis_scale": 0.666,
+    "waist_dip": -0.0201,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p137",
+    "pick_err_mm": 0.13,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p138",
+    "xy": [
+      0.665,
+      -0.261
+    ],
+    "yaw_deg": -10.0,
+    "chassis_scale": 0.671,
+    "waist_dip": -0.0202,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p138",
+    "pick_err_mm": 0.41,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p139",
+    "xy": [
+      0.706,
+      -0.176
+    ],
+    "yaw_deg": 0.7,
+    "chassis_scale": 0.698,
+    "waist_dip": -0.0195,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p139",
+    "pick_err_mm": 0.1,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p140",
+    "xy": [
+      0.683,
+      -0.205
+    ],
+    "yaw_deg": -10.1,
+    "chassis_scale": 0.712,
+    "waist_dip": -0.0208,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p140",
+    "pick_err_mm": 0.58,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p141",
+    "xy": [
+      0.715,
+      -0.373
+    ],
+    "yaw_deg": 5.0,
+    "chassis_scale": 0.703,
+    "waist_dip": -0.0196,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p141",
+    "pick_err_mm": 1.46,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p142",
+    "xy": [
+      0.759,
+      -0.356
+    ],
+    "yaw_deg": 8.5,
+    "chassis_scale": 0.677,
+    "waist_dip": -0.0193,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p142",
+    "pick_err_mm": 1.94,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p143",
+    "xy": [
+      0.748,
+      -0.347
+    ],
+    "yaw_deg": 0.8,
+    "chassis_scale": 0.688,
+    "waist_dip": -0.0191,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p143",
+    "pick_err_mm": 1.24,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p144",
+    "xy": [
+      0.714,
+      -0.339
+    ],
+    "yaw_deg": -10.0,
+    "chassis_scale": 0.666,
+    "waist_dip": -0.0199,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p144",
+    "pick_err_mm": 0.26,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p145",
+    "xy": [
+      0.745,
+      -0.271
+    ],
+    "yaw_deg": -3.9,
+    "chassis_scale": 0.674,
+    "waist_dip": -0.0199,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p145",
+    "pick_err_mm": 0.22,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p146",
+    "xy": [
+      0.736,
+      -0.296
+    ],
+    "yaw_deg": -8.1,
+    "chassis_scale": 0.669,
+    "waist_dip": -0.0207,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p146",
+    "pick_err_mm": 0.06,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p147",
+    "xy": [
+      0.755,
+      -0.234
+    ],
+    "yaw_deg": -4.7,
+    "chassis_scale": 0.697,
+    "waist_dip": -0.0208,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p147",
+    "pick_err_mm": 0.13,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p148",
+    "xy": [
+      0.751,
+      -0.257
+    ],
+    "yaw_deg": 9.0,
+    "chassis_scale": 0.714,
+    "waist_dip": -0.0196,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p148",
+    "pick_err_mm": 0.84,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p149",
+    "xy": [
+      0.731,
+      -0.187
+    ],
+    "yaw_deg": 3.0,
+    "chassis_scale": 0.671,
+    "waist_dip": -0.0195,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p149",
+    "pick_err_mm": 0.1,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p150",
+    "xy": [
+      0.724,
+      -0.191
+    ],
+    "yaw_deg": 15.9,
+    "chassis_scale": 0.669,
+    "waist_dip": -0.0202,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p150",
+    "pick_err_mm": 0.38,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p151",
+    "xy": [
+      0.772,
+      -0.389
+    ],
+    "yaw_deg": -3.4,
+    "chassis_scale": 0.656,
+    "waist_dip": -0.0204,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p151",
+    "pick_err_mm": 1.38,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p152",
+    "xy": [
+      0.772,
+      -0.382
+    ],
+    "yaw_deg": -7.4,
+    "chassis_scale": 0.68,
+    "waist_dip": -0.021,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p152",
+    "pick_err_mm": 0.81,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p153",
+    "xy": [
+      0.761,
+      -0.325
+    ],
+    "yaw_deg": -5.9,
+    "chassis_scale": 0.66,
+    "waist_dip": -0.0198,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p153",
+    "pick_err_mm": 0.63,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p154",
+    "xy": [
+      0.784,
+      -0.323
+    ],
+    "yaw_deg": 12.6,
+    "chassis_scale": 0.706,
+    "waist_dip": -0.0196,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p154",
+    "pick_err_mm": 1.9,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p155",
+    "xy": [
+      0.805,
+      -0.285
+    ],
+    "yaw_deg": 3.1,
+    "chassis_scale": 0.707,
+    "waist_dip": -0.0203,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p155",
+    "pick_err_mm": 0.91,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p156",
+    "xy": [
+      0.799,
+      -0.296
+    ],
+    "yaw_deg": -9.3,
+    "chassis_scale": 0.653,
+    "waist_dip": -0.0209,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p156",
+    "pick_err_mm": 0.35,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p157",
+    "xy": [
+      0.794,
+      -0.227
+    ],
+    "yaw_deg": 1.7,
+    "chassis_scale": 0.709,
+    "waist_dip": -0.0197,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p157",
+    "pick_err_mm": 0.56,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p158",
+    "xy": [
+      0.794,
+      -0.26
+    ],
+    "yaw_deg": -14.6,
+    "chassis_scale": 0.703,
+    "waist_dip": -0.0194,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p158",
+    "pick_err_mm": 0.34,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p159",
+    "xy": [
+      0.765,
+      -0.182
+    ],
+    "yaw_deg": -0.2,
+    "chassis_scale": 0.709,
+    "waist_dip": -0.0196,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p159",
+    "pick_err_mm": 0.19,
+    "drop_err_mm": 9.88
+  },
+  {
+    "name": "p160",
+    "xy": [
+      0.808,
+      -0.19
+    ],
+    "yaw_deg": 7.7,
+    "chassis_scale": 0.685,
+    "waist_dip": -0.02,
+    "case_dir": "/tmp/omp-mq03-v12/omp_prod/cases/p160",
+    "pick_err_mm": 0.65,
+    "drop_err_mm": 9.88
+  }
+]

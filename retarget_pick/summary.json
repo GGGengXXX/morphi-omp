@@ -1,0 +1,198 @@
+{
+  "cases": [
+    {
+      "case": "near",
+      "passed": true,
+      "checks": {
+        "physical_lift": true,
+        "grip": true,
+        "elbow_reference": true,
+        "bin_mesh_and_containment": true,
+        "at_rest": true,
+        "arm_clearance": true
+      },
+      "bottle_xy_m": [
+        0.5399999564477701,
+        -0.30999987074593244
+      ],
+      "offset_from_original_cm": 26.03022279948897,
+      "lift_cm_at_7s": 41.24017438929541,
+      "carry_bilateral_fraction": 1.0,
+      "max_elbow_error_degrees_vs_demo": 19.90968792320843,
+      "elbow_min_max_degrees": [
+        -45.66796242537581,
+        -29.00999420718119
+      ],
+      "waist_pick_release_deg": [
+        -50.65444507362042,
+        -9.558105252813313
+      ],
+      "last_half_sec_max_speed_m_s": 0.0006076317513361573,
+      "bin_intersections": {
+        "wall_or_rim": 0,
+        "bottom": 0,
+        "handle": 0
+      },
+      "below_rim_cm": 3.3897129379717312
+    },
+    {
+      "case": "front",
+      "passed": false,
+      "checks": {
+        "physical_lift": true,
+        "grip": true,
+        "elbow_reference": true,
+        "bin_mesh_and_containment": true,
+        "at_rest": false,
+        "arm_clearance": true
+      },
+      "bottle_xy_m": [
+        0.6999999847920869,
+        -0.25999981263599853
+      ],
+      "offset_from_original_cm": 9.589566034316364,
+      "lift_cm_at_7s": 41.29332588116964,
+      "carry_bilateral_fraction": 1.0,
+      "max_elbow_error_degrees_vs_demo": 19.90968673018871,
+      "elbow_min_max_degrees": [
+        -45.66796234118121,
+        -29.009993812053363
+      ],
+      "waist_pick_release_deg": [
+        -50.65444507362042,
+        -9.558105252813313
+      ],
+      "last_half_sec_max_speed_m_s": 0.1076333150267601,
+      "bin_intersections": {
+        "wall_or_rim": 0,
+        "bottom": 0,
+        "handle": 0
+      },
+      "below_rim_cm": 3.0042528615948805
+    },
+    {
+      "case": "right",
+      "passed": true,
+      "checks": {
+        "physical_lift": true,
+        "grip": true,
+        "elbow_reference": true,
+        "bin_mesh_and_containment": true,
+        "at_rest": true,
+        "arm_clearance": true
+      },
+      "bottle_xy_m": [
+        0.7000000134589207,
+        -0.3799998776379276
+      ],
+      "offset_from_original_cm": 15.190149904218414,
+      "lift_cm_at_7s": 41.28084492625688,
+      "carry_bilateral_fraction": 1.0,
+      "max_elbow_error_degrees_vs_demo": 19.909688739448818,
+      "elbow_min_max_degrees": [
+        -45.66796167546322,
+        -29.009995224901697
+      ],
+      "waist_pick_release_deg": [
+        -50.65444507362042,
+        -9.558105252813313
+      ],
+      "last_half_sec_max_speed_m_s": 0.0007116892957128584,
+      "bin_intersections": {
+        "wall_or_rim": 0,
+        "bottom": 0,
+        "handle": 0
+      },
+      "below_rim_cm": 3.52888062292431
+    },
+    {
+      "case": "left",
+      "passed": true,
+      "checks": {
+        "physical_lift": true,
+        "grip": true,
+        "elbow_reference": true,
+        "bin_mesh_and_containment": true,
+        "at_rest": true,
+        "arm_clearance": true
+      },
+      "bottle_xy_m": [
+        0.7900000064268105,
+        -0.1799999698722245
+      ],
+      "offset_from_original_cm": 8.238397782382282,
+      "lift_cm_at_7s": 41.502697793425845,
+      "carry_bilateral_fraction": 1.0,
+      "max_elbow_error_degrees_vs_demo": 19.909690357817162,
+      "elbow_min_max_degrees": [
+        -45.66796253986119,
+        -29.009994652074603
+      ],
+      "waist_pick_release_deg": [
+        -50.65444507362042,
+        -9.558105252813313
+      ],
+      "last_half_sec_max_speed_m_s": 0.00042495428351685405,
+      "bin_intersections": {
+        "wall_or_rim": 0,
+        "bottom": 0,
+        "handle": 0
+      },
+      "below_rim_cm": 5.469283280447874
+    },
+    {
+      "case": "holdout",
+      "passed": true,
+      "checks": {
+        "physical_lift": true,
+        "grip": true,
+        "elbow_reference": true,
+        "bin_mesh_and_containment": true,
+        "at_rest": true,
+        "arm_clearance": true
+      },
+      "bottle_xy_m": [
+        0.6400000040255508,
+        -0.349999809505613
+      ],
+      "offset_from_original_cm": 17.891073039825933,
+      "lift_cm_at_7s": 41.247060873114755,
+      "carry_bilateral_fraction": 1.0,
+      "max_elbow_error_degrees_vs_demo": 19.90968677192963,
+      "elbow_min_max_degrees": [
+        -45.66796179124255,
+        -29.009994501005995
+      ],
+      "waist_pick_release_deg": [
+        -50.65444507362042,
+        -9.558105252813313
+      ],
+      "last_half_sec_max_speed_m_s": 0.0005283526843413711,
+      "bin_intersections": {
+        "wall_or_rim": 0,
+        "bottom": 0,
+        "handle": 0
+      },
+      "below_rim_cm": 5.277823530372877
+    }
+  ],
+  "accepted": [
+    "near",
+    "right",
+    "left",
+    "holdout"
+  ],
+  "development": [
+    "near",
+    "front",
+    "right",
+    "left"
+  ],
+  "held_out": "holdout",
+  "open_gripper_control": {
+    "max_lift_m": 0.0003055436923611321,
+    "max_bilateral_contact_n": 0.0
+  },
+  "total_accepted_frames": 1044,
+  "fps": 20
+}

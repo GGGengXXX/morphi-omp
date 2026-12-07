@@ -1,0 +1,75 @@
+{
+  "trainer": "/tmp/omp-pi05-code/src/lerobot/scripts/lerobot_train.py",
+  "trainer_sha256": "df3bb8b683dccaca922f0a96c268f65b59eede25469708fee67c471b038508ed",
+  "checkpoint": "/mnt/data/cpfs/b5/cjf/models/pi05_base",
+  "torch": "2.7.1+cu126",
+  "device": "NVIDIA L20",
+  "train_expert_only": true,
+  "checkpoint_projection_sha256": "8b9014af9922a95380c609bf19596cf4dcb043864486261afdfa3a0b040ccc02",
+  "parameter": "model.action_out_proj.weight",
+  "camera_batch": {
+    "observation.images.left": [
+      1,
+      3,
+      448,
+      448
+    ],
+    "observation.images.right": [
+      1,
+      3,
+      448,
+      448
+    ],
+    "observation.images.head": [
+      1,
+      3,
+      448,
+      448
+    ]
+  },
+  "action_shape": [
+    1,
+    50,
+    23
+  ],
+  "initial_lr": 5e-05,
+  "before_sha256": "8b9014af9922a95380c609bf19596cf4dcb043864486261afdfa3a0b040ccc02",
+  "vision_input_shapes": [
+    [
+      1,
+      3,
+      224,
+      224
+    ],
+    [
+      1,
+      3,
+      224,
+      224
+    ],
+    [
+      1,
+      3,
+      224,
+      224
+    ]
+  ],
+  "vision_input_masks": [
+    [
+      true
+    ],
+    [
+      true
+    ],
+    [
+      true
+    ]
+  ],
+  "projection_gradient_l2": 16.13806915283203,
+  "after_sha256": "75cee769e7236c74640e11931fed3f13a73e77afb196a4d9faabe7ad0992f5b3",
+  "changed_elements": 32768,
+  "parameter_elements": 32768,
+  "max_abs_delta": 5.00604510307312e-05,
+  "loss": 3.434042453765869,
+  "gradient_norm": 35.18241500854492
+}

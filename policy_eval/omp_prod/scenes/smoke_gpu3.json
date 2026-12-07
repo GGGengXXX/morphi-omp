@@ -1,0 +1,11 @@
+[
+  {
+    "out_name": "blue_carpet_business__p021",
+    "scene": "blue_carpet_business",
+    "base_case": "p021",
+    "structure": "structure_p021.mp4",
+    "first": "ref_blue_carpet_business.png",
+    "prompt": "prompt_blue_carpet_business.txt",
+    "seed": 1400
+  }
+]

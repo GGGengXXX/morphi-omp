@@ -1,0 +1,11 @@
+[
+  {
+    "out_name": "dark_walnut_evening__p008",
+    "scene": "dark_walnut_evening",
+    "base_case": "p008",
+    "structure": "structure_p008.mp4",
+    "first": "ref_dark_walnut_evening.png",
+    "prompt": "prompt_dark_walnut_evening.txt",
+    "seed": 1300
+  }
+]

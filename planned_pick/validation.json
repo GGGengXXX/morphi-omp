@@ -1,0 +1,41 @@
+{
+  "bottle_grasp_point_world_xy_m": [
+    0.54,
+    -0.31
+  ],
+  "original_grasp_point_world_xy_m": [
+    0.7958709838470702,
+    -0.2621744879797676
+  ],
+  "planar_displacement_m": 0.260302208931974,
+  "grasp_height_gain_at_end_of_lift_m": 0.19007567071024617,
+  "max_grasp_point_height_gain_m": 0.5931529234866845,
+  "first_and_last_bilateral_contact_s": [
+    2.8166666666666664,
+    9.960416666666667
+  ],
+  "bilateral_contact_fraction_during_carry": 1.0,
+  "jaw_force_threshold_per_pad_N": 0.03,
+  "open_control_max_grasp_point_height_gain_m": 2.6959657839498163e-09,
+  "final_half_second_max_linear_speed_m_s": 0.0,
+  "meshes": {
+    "sample_hz": 480,
+    "sample_count": 6001,
+    "bottle_mesh_parts": 4,
+    "intersecting_samples": {
+      "wall_or_rim": 0,
+      "bottom": 0,
+      "handle": 0
+    },
+    "final_lowest_point_from_inner_floor_mm": 0.8745749600226893,
+    "final_lowest_point_from_outside_bottom_mm": 15.874575556069138,
+    "final_conservative_side_clearance_mm": 0.35611591841445966,
+    "final_highest_point_from_rim_mm": -42.64502714553445,
+    "passed": true
+  },
+  "max_ik_waypoint_position_error_m": 1.3827486009733228e-05,
+  "planned_carry_clearance_m": 0.05732686234139558,
+  "physics_hz": 480,
+  "assumptions": "Known object and bin poses, fixed chassis and torso, static left-hand bin. Kinematic arm drives the wrist mount. Native screw-controlled gripper and bottle use PhysX dynamics. 30 g rigid bottle, approximate friction.",
+  "passed": true
+}

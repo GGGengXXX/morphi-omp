@@ -1,0 +1,56 @@
+[
+  {
+    "out_name": "dark_walnut_evening__p008",
+    "scene": "dark_walnut_evening",
+    "base_case": "p008",
+    "structure": "structure_p008.mp4",
+    "first": "ref_dark_walnut_evening.png",
+    "prompt": "prompt_dark_walnut_evening.txt",
+    "seed": 1300
+  },
+  {
+    "out_name": "dark_walnut_evening__p018",
+    "scene": "dark_walnut_evening",
+    "base_case": "p018",
+    "structure": "structure_p018.mp4",
+    "first": "ref_dark_walnut_evening.png",
+    "prompt": "prompt_dark_walnut_evening.txt",
+    "seed": 1301
+  },
+  {
+    "out_name": "dark_walnut_evening__p036",
+    "scene": "dark_walnut_evening",
+    "base_case": "p036",
+    "structure": "structure_p036.mp4",
+    "first": "ref_dark_walnut_evening.png",
+    "prompt": "prompt_dark_walnut_evening.txt",
+    "seed": 1302
+  },
+  {
+    "out_name": "dark_walnut_evening__p059",
+    "scene": "dark_walnut_evening",
+    "base_case": "p059",
+    "structure": "structure_p059.mp4",
+    "first": "ref_dark_walnut_evening.png",
+    "prompt": "prompt_dark_walnut_evening.txt",
+    "seed": 1303
+  },
+  {
+    "out_name": "dark_walnut_evening__p083",
+    "scene": "dark_walnut_evening",
+    "base_case": "p083",
+    "structure": "structure_p083.mp4",
+    "first": "ref_dark_walnut_evening.png",
+    "prompt": "prompt_dark_walnut_evening.txt",
+    "seed": 1304
+  },
+  {
+    "out_name": "dark_walnut_evening__p112",
+    "scene": "dark_walnut_evening",
+    "base_case": "p112",
+    "structure": "structure_p112.mp4",
+    "first": "ref_dark_walnut_evening.png",
+    "prompt": "prompt_dark_walnut_evening.txt",
+    "seed": 1305
+  }
+]
