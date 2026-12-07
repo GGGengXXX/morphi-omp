@@ -64,3 +64,5 @@ policy_eval/omp_prod/real_ref_f1060*.png
 policy_eval/omp_prod/scenes/ref_*.png
 policy_eval/omp_prod/feishu_*.md
 v2_full_horizon/proto01/
+v2_full_horizon/batch_qc/
+v2_full_horizon/real_ref_f0_single.png
